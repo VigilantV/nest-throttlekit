@@ -1,0 +1,22 @@
+{
+  "name": "nest-throttlekit-basic-example",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "cross-env NODE_OPTIONS=--preserve-symlinks ts-node src/main.ts"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.9",
+    "@nestjs/core": "^11.1.9",
+    "@nestjs/platform-express": "^11.1.9",
+    "ioredis": "^5.4.1",
+    "nest-throttlekit": "file:../..",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,25 @@
+### fixed window (default policy)
+# tip: add ?refresh=true to see remaining points change
+GET http://localhost:3001/
+
+### rolling window policy
+GET http://localhost:3001/rolling
+
+### token bucket policy
+GET http://localhost:3001/bucket
+
+### inline override (custom fixed window)
+GET http://localhost:3001/inline
+
+### user-scoped keys (per-key buckets)
+# send multiple keys to see independent buckets
+GET http://localhost:3001/user
+x-api-key: alpha
+
+### skip guard
+GET http://localhost:3001/skip
+
+###
+# When testing the Redis-backed mode, export REDIS_URL=redis://localhost:6379
+# before starting the server so these same requests exercise the shared store.
+
