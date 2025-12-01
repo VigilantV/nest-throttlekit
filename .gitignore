@@ -1,0 +1,16 @@
+# Node dependency folders
+node_modules/
+examples/**/node_modules/
+
+# Compiled output
+dist/
+examples/**/dist/
+
+# npm publish artifacts
+nest-throttlekit-*.tgz
+
+# Debug logs created by package managers
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
